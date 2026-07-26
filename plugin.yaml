@@ -1,0 +1,6 @@
+name: danbooru-style-lexicon
+version: 0.1.2
+description: Optional Krea2 Turbo style-language retrieval for Hermes
+provides_tools:
+  - style_lexicon_search
+  - style_lexicon_get

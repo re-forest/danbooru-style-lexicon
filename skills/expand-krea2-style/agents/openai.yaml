@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expand Krea2 Style"
+  short_description: "Expand visual requests into Krea2-ready English"
+  default_prompt: "Use $expand-krea2-style to turn my simple visual description into a clean English Krea2 Turbo style segment."

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "ingest_version": "0.1.0",
+  "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+  "source_csv": "data/raw/danbooru_tag_wiki.csv",
+  "entry_count": 568,
+  "stats_scope": "initial_ingest_before_review_and_gap_fill",
+  "stats": {
+    "rows_total": 141802,
+    "with_text": 62580,
+    "skip_filter": 62017,
+    "kept": 562,
+    "slot:scene": 75,
+    "axis:background": 83,
+    "slot:camera": 36,
+    "axis:camera": 36,
+    "slot:style": 373,
+    "axis:medium": 71,
+    "axis:color": 37,
+    "axis:format": 170,
+    "skip_no_text": 79222,
+    "axis:aesthetic": 57,
+    "slot:either": 78,
+    "axis:light": 55,
+    "axis:other_visual": 23,
+    "axis:line": 26,
+    "axis:print_texture": 10,
+    "axis:shading": 17,
+    "skip_text_prefix": 1
+  },
+  "final_slot_counts": {
+    "style": 159,
+    "scene": 58,
+    "camera": 18,
+    "either": 18,
+    "avoid": 315
+  },
+  "identity_rules": {
+    "tag_is_dictionary_id": true,
+    "krea2_uses_krea2_nl_not_raw_tag": true,
+    "require_danbooru_text": true
+  },
+  "core_count": 44,
+  "outputs": {
+    "jsonl": "entries.jsonl",
+    "summary_csv": "entries_summary.csv",
+    "meta": "entries.meta.json",
+    "core_json": "core_entries.json"
+  },
+  "must22_resolved_at": "2026-07-24T03:44:22.431513+00:00",
+  "must22_count": 22,
+  "active_emit_count": 250,
+  "blocked_emit_count": 318,
+  "bulk_drop_applied_at": "2026-07-24T03:47:14.977343+00:00",
+  "bulk_drop_count": 310,
+  "gap_fill_applied_at": "2026-07-24T03:47:14.977343+00:00",
+  "gap_fill_results": [
+    {
+      "id": "acrylic_stand_(object)",
+      "status": "added",
+      "emit": false,
+      "slot": "avoid",
+      "note": "object/goods prop, not paint technique; recorded but blocked"
+    },
+    {
+      "id": "cel_shading",
+      "status": "added",
+      "emit": false,
+      "slot": "avoid",
+      "note": "deprecated/ambiguous; use anime_coloring (2D) or cel_rendering (3D)"
+    },
+    {
+      "id": "ink_wash_painting",
+      "status": "added",
+      "emit": true,
+      "slot": "style",
+      "note": "traditional ink wash technique"
+    },
+    {
+      "id": "marker",
+      "status": "added",
+      "emit": false,
+      "note": "object tag; technique is marker_(medium)"
+    },
+    {
+      "id": "pastel_goth",
+      "status": "added",
+      "emit": true,
+      "slot": "style",
+      "note": "fashion/visual aesthetic family"
+    },
+    {
+      "id": "cel_rendering",
+      "status": "added",
+      "emit": true,
+      "slot": "style",
+      "note": "auto companion for deprecated cel_shading",
+      "auto": true
+    }
+  ],
+  "checkpoint": "v0.1.0-checkpoint",
+  "checkpoint_at": "2026-07-24T03:57:15.159537+00:00",
+  "publishable": true,
+  "phase": "1-complete"
+}

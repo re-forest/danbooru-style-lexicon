@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "flat_color",
+    "tag": "flat_color",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/flat_color",
+    "danbooru_text": "An image that is colored in solid blocks of color, without shadows, highlights, or gradients. The image is \"flat\" in that there are little to no indications of depth. Examples See also anime coloring high contrast partially colored ligne claire (An art style that utilizes flat colors) limited palette no lineart blending (A possible result of flat colors) Tag group:Image composition Tag group:Colors External links Comic Book Glossary: Flat Color Comics The following tags are aliased to this tag: flat_colors ( learn more ).",
+    "danbooru_translation": "平涂",
+    "definition_short": "An image that is colored in solid blocks of color, without shadows, highlights, or gradients. The image is \"flat\" in that there are little to no indications of depth.",
+    "axes": [
+      "shading",
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "limited_palette",
+      "ligne_claire",
+      "high_contrast"
+    ],
+    "opposes_ids": [
+      "anime_coloring",
+      "painterly"
+    ],
+    "krea2_nl": "solid flat color blocks with little or no shading, highlights, or gradients",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "anime_coloring",
+    "tag": "anime_coloring",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/anime_coloring",
+    "danbooru_text": "A 2D rendering technique consisting of hard-edge shading, as opposed to any soft-edge coloring techniques, such as those prominent in painterly styles. It is the most common technique in 2D anime production. For the similar technique employed in artworks that are 3D - or that intentionally mimic 3D media - see cel rendering . Examples A key frame with color traces The finalized image with anime coloring See also 1990s (style) 2000s (style) fake screenshot flat color official style Tag Group:Colors The following tags are aliased to this tag: cel_shading_(2d) ( learn more ).",
+    "danbooru_translation": "アニメ塗り, セル画, 动画着色",
+    "definition_short": "A 2D rendering technique consisting of hard-edge shading, as opposed to any soft-edge coloring techniques, such as those prominent in painterly styles. It is the most common technique in 2D anime production. For the similar technique employed in artworks that are 3D - or that intentionally mimic 3D media - see cel rendering .",
+    "axes": [
+      "shading"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "flat_color",
+      "cel_shading"
+    ],
+    "opposes_ids": [
+      "painterly",
+      "flat_color"
+    ],
+    "krea2_nl": "hard-edged anime cel shading with clear shade cuts, not soft painterly blending",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "painterly",
+    "tag": "painterly",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/painterly",
+    "danbooru_text": "Suggestive or characteristic of a painting or of the art of painting. The exact style can vary, but common imitations are watercolor and acrylic. Examples See also Fine art parody Style parody Painting (medium) faux traditional media",
+    "danbooru_translation": "digital_painting, digitalpainting",
+    "definition_short": "Suggestive or characteristic of a painting or of the art of painting. The exact style can vary, but common imitations are watercolor and acrylic.",
+    "axes": [
+      "shading",
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "anime_coloring",
+      "flat_color"
+    ],
+    "krea2_nl": "painterly brushy finish suggestive of hand painting, softer blends than cel cuts",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "no_lineart",
+    "tag": "no_lineart",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/no_lineart",
+    "danbooru_text": "A drawing that has little or no line-art. Shapes are rendered rather than outlined. Eyes excluded. See also color trace flat color painterly Tag group:Image composition The following tags are aliased to this tag: lineless and no_line-art ( learn more ).",
+    "danbooru_translation": "主線なし",
+    "definition_short": "A drawing that has little or no line-art. Shapes are rendered rather than outlined. Eyes excluded.",
+    "axes": [
+      "line"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "lineart",
+      "colored_lineart"
+    ],
+    "krea2_nl": "lineless rendering where shapes are defined by paint and value rather than outlines",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "lineart",
+    "tag": "lineart",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/lineart",
+    "danbooru_text": "Art consisting mostly of solid lines, with no coloring or shading. Image should be finished-looking, with crisp, clean lines. Basically, it's one step away, whether it's color or shading, from being a professional-looking work. For rougher-looking art, see sketch . For linearts with more coloring than spot color , use partially colored instead. Examples See also color trace continuous line drawing no lineart outline The following tags are aliased to this tag: line_art ( learn more ).",
+    "danbooru_translation": "線画",
+    "definition_short": "Art consisting mostly of solid lines, with no coloring or shading. Image should be finished-looking, with crisp, clean lines. Basically, it's one step away, whether it's color or shading, from being a professional-looking work. For rougher-looking art, see sketch . For linearts with more coloring than spot color , use partially colored instead.",
+    "axes": [
+      "line"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "no_lineart"
+    ],
+    "krea2_nl": "lineart: art consisting mostly of solid lines, with no coloring or shading.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "colored_lineart",
+    "tag": "colored_lineart",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/colored_lineart",
+    "danbooru_text": "Lineart that is distinctly a different color other than black. This should be noticeable from the thumbnail. Example Do not use if there's regular lineart with a colored outline - use the corresponding outline tag instead, e.g. pink outline . ( post #3049904 ) Do not use for images of uncolored animation frames, use color trace instead.",
+    "danbooru_translation": "色トレス",
+    "definition_short": "Lineart that is distinctly a different color other than black. This should be noticeable from the thumbnail. Example Do not use if there's regular lineart with a colored outline - use the corresponding outline tag instead, e.g. pink outline . ( post #3049904 ) Do not use for images of uncolored animation frames, use color trace instead.",
+    "axes": [
+      "line"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "colored lineart: lineart that is distinctly a different color other than black.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "limited_palette",
+    "tag": "limited_palette",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/limited_palette",
+    "danbooru_text": "An image that uses a small number of distinct colors. Images fitting this tag use more than one color besides black and in more of the image than what would be considered spot coloring . Likely to also be considered partially colored . Examples See also anaglyph monochrome pastel colors neon palette The following tags are aliased to this tag: restricted_palette ( learn more ).",
+    "danbooru_translation": "カラーパレット",
+    "definition_short": "An image that uses a small number of distinct colors. Images fitting this tag use more than one color besides black and in more of the image than what would be considered spot coloring . Likely to also be considered partially colored .",
+    "axes": [
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "limited palette using only a small set of distinct colors",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "pastel_colors",
+    "tag": "pastel_colors",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/pastel_colors",
+    "danbooru_text": "An image colored primarily with pale shades and hues, achieved by using low contrast and high saturation. Not to be confused with pale color , which is achieved solely with low contrast. Also not to be confused with muted color , which is achieved solely with low saturation. See also colorful yume kawaii",
+    "danbooru_translation": "パステルカラー, pastel, パステル",
+    "definition_short": "An image colored primarily with pale shades and hues, achieved by using low contrast and high saturation. Not to be confused with pale color , which is achieved solely with low contrast. Also not to be confused with muted color , which is achieved solely with low saturation.",
+    "axes": [
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "muted_color",
+      "high_contrast"
+    ],
+    "krea2_nl": "pastel palette with low contrast and relatively high chroma soft hues",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "high_contrast",
+    "tag": "high_contrast",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/high_contrast",
+    "danbooru_text": "A picture that features sharp divisions between very dark colors and light colors. More commonly seen in greyscale works, but it can also be seen of colorful ones too. Look for broad ink-like strokes, pitch black shadowing, and solid black and white colors. These are often results of flat color or manga -like coloring). Halftone may be present too. Not to be confused with spot color or color contrast . Examples See also flat color posterized Tag Group:Colors Tag Group:Image Composition",
+    "danbooru_translation": null,
+    "definition_short": "A picture that features sharp divisions between very dark colors and light colors. More commonly seen in greyscale works, but it can also be seen of colorful ones too. Look for broad ink-like strokes, pitch black shadowing, and solid black and white colors. These are often results of flat color or manga -like coloring). Halftone may be present too.",
+    "axes": [
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "high contrast: picture that features sharp divisions between very dark colors and light colors.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "monochrome",
+    "tag": "monochrome",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/monochrome",
+    "danbooru_text": "An image drawn in predominantly one color. It doesn't have to be just black and white; it could be another color such as sepia , red , blue , green , etc. If the image uses more than just black and white and uses more shades of grey, also tag with greyscale . For non- greyscale monochrome pictures, add the appropriate color tag, such as red theme , blue theme , green theme etc. Monochrome and partially colored are mutually exclusive. For monochrome pictures with just a bit of color, use monochrome and spot color together. If the image has a range of colors but appears grayed out or washed out, see muted color and pale color . Comics and doujinshi are often monochrome. Examples Greyscale Sepia Red theme Colors greyscale sepia blue theme brown theme aqua theme green theme yellow theme orange theme pink theme red theme purple theme brown theme See also flat color high contrast limited palette lineart multiple monochrome partially colored pale color color drain anime coloring screentones spot color Tag Group:Colors Tag Group:Image composition The following tags are aliased to this tag: monochromatic ( learn more ). The following tags implicate this tag: greyscale ( learn more ).",
+    "danbooru_translation": "モノクロ, モノクロ画, 单色调, モノクローム, 黑白",
+    "definition_short": "An image drawn in predominantly one color. It doesn't have to be just black and white; it could be another color such as sepia , red , blue , green , etc. If the image uses more than just black and white and uses more shades of grey, also tag with greyscale .",
+    "axes": [
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "monochrome: image drawn in predominantly one color.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "spot_color",
+    "tag": "spot_color",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/spot_color",
+    "danbooru_text": "A mostly- monochrome , muted and/or dark picture, with a few colors employed to 'pop out' and draw the viewer's attention. Not to be confused with a partially colored image. In particular, unfinished pictures which the artist fully colors later should usually be tagged partially colored, not spot color. Examples See also Color contrast Limited palette Tag Group:Colors The following tags are aliased to this tag: spot_colors ( learn more ).",
+    "danbooru_translation": "单色基调, 专色",
+    "definition_short": "A mostly- monochrome , muted and/or dark picture, with a few colors employed to 'pop out' and draw the viewer's attention. Not to be confused with a partially colored image. In particular, unfinished pictures which the artist fully colors later should usually be tagged partially colored, not spot color.",
+    "axes": [
+      "color"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "partially_colored"
+    ],
+    "krea2_nl": "spot color: mostly- monochrome , muted and/or dark picture, with a few colors employed to 'pop out' and draw the viewer's attention.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "traditional_media",
+    "tag": "traditional_media",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/traditional_media",
+    "danbooru_text": "An artwork drawn with traditional tools without a computer. This is in contrast with \"digital media\" which dominate Danbooru. Please use this tag only if you're 100% sure that the image is actually drawn by hand. Use faux traditional media for digital images that mimic a hand-drawn/non-CG style. An image that is partly traditional, but also contains digital elements (e.g. digital spot color ), should receive the additional tag mixed media . Digital filtering, performed to improve the visibility of the traditional artwork (e.g. color adjustment), rather than as a creative effect or to remove flaws, does not make an image mixed media . A good way to tell if a drawing is traditional is to look for \"analog\" or アナログ in kana. You'll find this tag on Pixiv and used on some Japanese artists' sites. (Beware however that some people will tag their image \"アナログ\" that don't qualify to our standards of the tag). If the image of the work is a photograph of the work, rather than a scanned work, then the tag photo (medium) is applicable. For non-drawn physical art, see unconventional media . Media acrylic paint (medium) airbrush (medium) ballpoint pen (medium) brush (medium) chalk (medium) calligraphy brush (medium) canvas (medium) charcoal (medium) colored pencil (medium) color ink (medium) coupy pencil (medium) crayon (medium) gouache (medium) graphite (medium) ink (medium) marker (medium) millipen (medium) nib pen (medium) oil painting (medium) painting (medium) pastel (medium) photo (medium) tempera (medium) watercolor (medium) watercolor pencil (medium) Examples Handdrawn ( add these): post #192450 , post #261 Not handdrawn, but looks like it ( don't add these): post #152272 Mostly handdrawn, but colored or significantly polished up on computer ( add these, but also tag them mixed_media ): post #152287 The following tags are aliased to this tag: handdrawn ( learn more ). The following tags implicate this tag: acrylic_gouache_(medium) , colored_pencil_(medium) , crayon_(medium) , graphite_(medium) , marker_(medium) , painting_(medium) , pastel_(medium) , pen_(medium) , and watercolor_pencil_(medium) ( learn more ).",
+    "danbooru_translation": "アナログ, 手描き, 手绘, 手書き, アナログイラスト, 素描, traditionalart, traditional_art",
+    "definition_short": "An artwork drawn with traditional tools without a computer. This is in contrast with \"digital media\" which dominate Danbooru. Please use this tag only if you're 100% sure that the image is actually drawn by hand. Use faux traditional media for digital images that mimic a hand-drawn/non-CG style.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "graphite_(medium)",
+      "marker_(medium)",
+      "watercolor_(medium)"
+    ],
+    "opposes_ids": [
+      "faux_traditional_media"
+    ],
+    "krea2_nl": "genuine traditional hand-made media look (non-digital creation)",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "faux_traditional_media",
+    "tag": "faux_traditional_media",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/faux_traditional_media",
+    "danbooru_text": "A digitally-created image designed to look like traditional media . Use this tag for digitally created works that mimic brush paintings, watercolor effects , felt/marker pen created works, or images that otherwise portray a clearly \"analog\" style despite being created on a computer. Use mixed media for images that were created with a combination of traditional media and computer programs (e.g. graphite or nib pen lineart that has been digitally colored). See also traditional media painterly watercolor effect | ( post #6494041 ) Tag group:Image composition",
+    "danbooru_translation": null,
+    "definition_short": "A digitally-created image designed to look like traditional media . Use this tag for digitally created works that mimic brush paintings, watercolor effects , felt/marker pen created works, or images that otherwise portray a clearly \"analog\" style despite being created on a computer.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "traditional_media"
+    ],
+    "krea2_nl": "digital artwork emulating traditional media materials and marks (faux traditional media)",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "mixed_media",
+    "tag": "mixed_media",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/mixed_media",
+    "danbooru_text": "Artwork in which more than one medium or material has been employed, such as a combination of traditional media and digital (computer-based) media. Images where the use of traditional media isn't apparent to the viewer (e.g. traditional line art existed but was mostly obliterated by digital colors) count as neither traditional media nor mixed media. Likewise, if 3D assets are used, it must be apparent that they are 3D assets. If they are traced and colored over by hand, that is not mixed media. (e.g. post #5889413 ) This tag can also be used for images with a 2D foreground drawing over a 3D or photo background . Examples Traditional artwork with digital coloring Traditional drawing with masking tape Photo bashing with posterization applied, with drawn 2D characters 2D character, 3D vehicle asset",
+    "danbooru_translation": null,
+    "definition_short": "Artwork in which more than one medium or material has been employed, such as a combination of traditional media and digital (computer-based) media. Images where the use of traditional media isn't apparent to the viewer (e.g. traditional line art existed but was mostly obliterated by digital colors) count as neither traditional media nor mixed media.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "mixed media: artwork in which more than one medium or material has been employed, such as a combination of traditional media and digital (computer-based) media.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "watercolor_(medium)",
+    "tag": "watercolor_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/watercolor_(medium)",
+    "danbooru_text": "Traditional art created using watercolor paints. Watercolors are paints made of pigments suspended in a water soluble vehicle, typically referring to the traditional style of \"transparent\" watercolors (as opposed to \"opaque\" gouache . See also painting (medium) watercolor pencil (medium) watercolor background watercolor effect calligraphy brush (medium) The following tags are aliased to this tag: watercolor and watercolour ( learn more ). This tag implicates painting_(medium) ( learn more ).",
+    "danbooru_translation": "水彩, 透明水彩, すいさい, 水彩画",
+    "definition_short": "Traditional art created using watercolor paints. Watercolors are paints made of pigments suspended in a water soluble vehicle, typically referring to the traditional style of \"transparent\" watercolors (as opposed to \"opaque\" gouache .",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "watercolor_effect"
+    ],
+    "krea2_nl": "rendered as traditional-looking watercolor artwork, traditional art created using watercolor paints.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "watercolor_effect",
+    "tag": "watercolor_effect",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/watercolor_effect",
+    "danbooru_text": "When an artwork that didn't use any actual watercolor (usually a digital art) tries to mimic the effects of watercolors.",
+    "danbooru_translation": null,
+    "definition_short": "When an artwork that didn't use any actual watercolor (usually a digital art) tries to mimic the effects of watercolors.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "watercolor_(medium)"
+    ],
+    "krea2_nl": "watercolor effect: when an artwork that didn't use any actual watercolor (usually a digital art) tries to mimic the effects of watercolors.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "gouache_(medium)",
+    "tag": "gouache_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/gouache_(medium)",
+    "danbooru_text": "Similar in both theory and practice to watercolors , gouache has the distinction of laying opaque pigment on a substrate and using the water as a binder rather than to staining the substrate directly.  Long favoured by illustrators for its ability to cover large areas, many old movie posters are painted with this medium.  Notably, it can also be applied via pen or airbrush. The following tags are aliased to this tag: gouache ( learn more ). This tag implicates painting_(medium) ( learn more ).",
+    "danbooru_translation": "ガッシュ, グヮッシュ",
+    "definition_short": "Similar in both theory and practice to watercolors , gouache has the distinction of laying opaque pigment on a substrate and using the water as a binder rather than to staining the substrate directly. Long favoured by illustrators for its ability to cover large areas, many old movie posters are painted with this medium.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "watercolor_(medium)",
+      "painting_(medium)"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "rendered as traditional-looking gouache artwork, similar in both theory and practice to watercolors , gouache has the distinction of laying opaque pigment on a substrate and using the water as a binder rather than to st…",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "marker_(medium)",
+    "tag": "marker_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/marker_(medium)",
+    "danbooru_text": "Art done using markers, also known as felt-tip pens, most popularly Copic markers「コピック」, but also the more generic \"magic markers\"「マジック」. External links Wikipedia: Marker pen Copic Official Website The following tags are aliased to this tag: copics ( learn more ). This tag implicates traditional_media ( learn more ).",
+    "danbooru_translation": "コピック, マジック, copic",
+    "definition_short": "Art done using markers, also known as felt-tip pens, most popularly Copic markers「コピック」, but also the more generic \"magic markers\"「マジック」.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "rendered as traditional-looking marker artwork, art done using markers, also known as felt-tip pens, most popularly Copic markers「コピック」, but also the more generic \"magic markers\"「マジック」.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "graphite_(medium)",
+    "tag": "graphite_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/graphite_(medium)",
+    "danbooru_text": "Art created using a traditional or mechanical pencil . The following tags are aliased to this tag: graphite , pencil_(medium) , and pencil_sketch ( learn more ). This tag implicates traditional_media ( learn more ).",
+    "danbooru_translation": "シャープペンシル, シャーペン, 鉛筆画, 铅笔画",
+    "definition_short": "Art created using a traditional or mechanical pencil .",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "rendered as traditional-looking graphite artwork, art created using a traditional or mechanical pencil .",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "oil_painting_(medium)",
+    "tag": "oil_painting_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/oil_painting_(medium)",
+    "danbooru_text": "For when the image itself is an oil on canvas painting. Not to be confused with an oil painting in the image. The following tags are aliased to this tag: oil_painting ( learn more ). This tag implicates painting_(medium) ( learn more ).",
+    "danbooru_translation": "oil_painting, oilpainting, 油絵, 油彩",
+    "definition_short": "For when the image itself is an oil on canvas painting. Not to be confused with an oil painting in the image.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "rendered as traditional-looking oil painting artwork, for when the image itself is an oil on canvas painting.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "acrylic_paint_(medium)",
+    "tag": "acrylic_paint_(medium)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/acrylic_paint_(medium)",
+    "danbooru_text": "Works that were done using acrylic paint. The following tags are aliased to this tag: acrylic_paint ( learn more ). This tag implicates painting_(medium) ( learn more ).",
+    "danbooru_translation": "アクリル, アクリル絵具, アクリルガッシュ, アクリル画",
+    "definition_short": "Works that were done using acrylic paint.",
+    "axes": [
+      "medium"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "rendered as traditional-looking acrylic paint artwork, works that were done using acrylic paint.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "hatching_(texture)",
+    "tag": "hatching_(texture)",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/hatching_(texture)",
+    "danbooru_text": "A shading technique where shadows are made using closely spaced parallel or perpendicular lines. Common for graphite and pen illustrations. Examples Linear hatching Crosshatching Woven hatching All three See also halftone stippling traditional media faux traditional media External links Wikipedia: Hatching The following tags implicate this tag: crosshatching and linear_hatching ( learn more ).",
+    "danbooru_translation": "ハッチング, 排线",
+    "definition_short": "A shading technique where shadows are made using closely spaced parallel or perpendicular lines. Common for graphite and pen illustrations. Examples Linear hatching Crosshatching Woven hatching All three",
+    "axes": [
+      "shading",
+      "line"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "crosshatching",
+      "linear_hatching",
+      "stippling_(texture)"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "hatching (texture): shading technique where shadows are made using closely spaced parallel or perpendicular lines.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "crosshatching",
+    "tag": "crosshatching",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/crosshatching",
+    "danbooru_text": "A shading technique that uses intersecting lines of varying densities to simulate varying levels of darkness. A lightly colored object will have few lines, whereas a very dark object may have so many lines as to be solid black. Crosshatching is a variant of simple hatching and may have two or more directions in which the lines lie. This may be used alongside other forms of hatching , such as linear hatching or woven hatching . Examples Crosshatching Mostly crosshatching Linear hatching , woven hatching and crosshatching. See also Hatching (texture) Linear hatching Woven hatching This tag implicates hatching_(texture) ( learn more ).",
+    "danbooru_translation": "クロスハッチング, 交叉排线",
+    "definition_short": "A shading technique that uses intersecting lines of varying densities to simulate varying levels of darkness. A lightly colored object will have few lines, whereas a very dark object may have so many lines as to be solid black. Crosshatching is a variant of simple hatching and may have two or more directions in which the lines lie.",
+    "axes": [
+      "shading",
+      "line"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "crosshatching: shading technique that uses intersecting lines of varying densities to simulate varying levels of darkness.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "screentones",
+    "tag": "screentones",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/screentones",
+    "danbooru_text": "Screentone is a technique for applying textures and shades to drawings, used as an alternative to hatching . In the conventional process, patterns are transferred to paper from preprinted sheets, but the technique is also simulated in computer graphics, notably in Flipnote Studio and Macpaint. Ben-Day dots is a type of screentone. See also halftone dithering moire unmoving pattern The following tags implicate this tag: ben-day_dots ( learn more ).",
+    "danbooru_translation": "スクリーントーン",
+    "definition_short": "Screentone is a technique for applying textures and shades to drawings, used as an alternative to hatching . In the conventional process, patterns are transferred to paper from preprinted sheets, but the technique is also simulated in computer graphics, notably in Flipnote Studio and Macpaint. Ben-Day dots is a type of screentone.",
+    "axes": [
+      "shading",
+      "print_texture"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "halftone",
+      "ben-day_dots"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "screentones: screentone is a technique for applying textures and shades to drawings, used as an alternative to hatching .",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "halftone",
+    "tag": "halftone",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/halftone",
+    "danbooru_text": "A technique in which different tones of color or shades of grey are simulated using a pattern of dots that vary in size, shape or spacing. These can appear either by artistic choice, or as a consequence of reproduction. If the dots are all equal in size, use Ben-Day dots instead. Examples Ben-Day dots over the hair and faces vs Halftone over the background See also screentones Ben-Day dots dithering halftone background halftone outline polka dot hatching External links Wikipedia: Halftone The following tags are aliased to this tag: halftone_texture ( learn more ). The following tags implicate this tag: halftone_background and halftone_outline ( learn more ).",
+    "danbooru_translation": "ハーフトーン, 網点, 网点, 망점, 半色調",
+    "definition_short": "A technique in which different tones of color or shades of grey are simulated using a pattern of dots that vary in size, shape or spacing. These can appear either by artistic choice, or as a consequence of reproduction. If the dots are all equal in size, use Ben-Day dots instead. Examples Ben-Day dots over the hair and faces vs Halftone over the background",
+    "axes": [
+      "shading",
+      "print_texture"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "ben-day_dots"
+    ],
+    "krea2_nl": "halftone: technique in which different tones of color or shades of grey are simulated using a pattern of dots that vary in size, shape or spacing.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "ben-day_dots",
+    "tag": "ben-day_dots",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/ben-day_dots",
+    "danbooru_text": "A screentoning technique resembling halftone , using a pattern of dots of equal size, shape, and spacing, which is then applied to a given work to add texture and/or shade. If the dots are of varying sizes, use halftone instead. Examples Ben-Day dots over the hair and faces vs Halftone over the background This tag implicates screentones ( learn more ).",
+    "danbooru_translation": "ベンデイドット",
+    "definition_short": "A screentoning technique resembling halftone , using a pattern of dots of equal size, shape, and spacing, which is then applied to a given work to add texture and/or shade. If the dots are of varying sizes, use halftone instead. Examples Ben-Day dots over the hair and faces vs Halftone over the background This tag implicates screentones ( learn more ).",
+    "axes": [
+      "shading",
+      "print_texture"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "halftone"
+    ],
+    "krea2_nl": "ben-day dots: screentoning technique resembling halftone , using a pattern of dots of equal size, shape, and spacing, which is then applied to a given work to add texture and/or shade.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "backlighting",
+    "tag": "backlighting",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/backlighting",
+    "danbooru_text": "The light source appears to be behind the subject of the image. This causes the edges of the subject to glow, while the other areas remain darker. Examples See also sidelighting underlighting vignetting bloom Tag group:Image composition The following tags are aliased to this tag: backlit ( learn more ).",
+    "danbooru_translation": "逆光, 背光",
+    "definition_short": "The light source appears to be behind the subject of the image. This causes the edges of the subject to glow, while the other areas remain darker.",
+    "axes": [
+      "light"
+    ],
+    "prompt_slot": "either",
+    "related_ids": [
+      "bloom",
+      "sidelighting",
+      "underlighting"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "backlighting with luminous rim light and darker facing planes",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "sidelighting",
+    "tag": "sidelighting",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/sidelighting",
+    "danbooru_text": "When the source of lighting in a picture comes from the side. Examples See also backlighting underlighting vignetting bloom Tag group:Image composition",
+    "danbooru_translation": null,
+    "definition_short": "When the source of lighting in a picture comes from the side.",
+    "axes": [
+      "light"
+    ],
+    "prompt_slot": "either",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "sidelighting: when the source of lighting in a picture comes from the side.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "bloom",
+    "tag": "bloom",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/bloom",
+    "danbooru_text": "A visual technique simulating an artifact of photography in which bright lights appear to blur into surrounding areas. Often happens when a white background blends with the subject of the post or when a window is colored fully white and the colors blurs around the window. Examples window white background window shadow doorway sunbeam light rays Non-examples backlighting fading border See also tag group:lighting External links Wikipedia: Bloom (shader effect)",
+    "danbooru_translation": null,
+    "definition_short": "A visual technique simulating an artifact of photography in which bright lights appear to blur into surrounding areas. Often happens when a white background blends with the subject of the post or when a window is colored fully white and the colors blurs around the window.",
+    "axes": [
+      "light"
+    ],
+    "prompt_slot": "either",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "bloom: visual technique simulating an artifact of photography in which bright lights appear to blur into surrounding areas.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "dappled_sunlight",
+    "tag": "dappled_sunlight",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/dappled_sunlight",
+    "danbooru_text": "The effect of sunlight filtering through trees or leaves, creating a pattern of light and shadows. Use window shadow if light is instead being filtered through things that cover a window. Examples Non-examples window shadow See also caustics (underwater light ripples) sunbeam sunlight tree shade under tree crack of light The following tags are aliased to this tag: komorebi and sunlight_through_trees ( learn more ). This tag implicates sunlight ( learn more ).",
+    "danbooru_translation": "木漏れ日, 木洩れ陽, 树下光",
+    "definition_short": "The effect of sunlight filtering through trees or leaves, creating a pattern of light and shadows. Use window shadow if light is instead being filtered through things that cover a window. Examples Non-examples window shadow",
+    "axes": [
+      "light"
+    ],
+    "prompt_slot": "either",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "dappled sunlight: effect of sunlight filtering through trees or leaves, creating a pattern of light and shadows.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "depth_of_field",
+    "tag": "depth_of_field",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/depth_of_field",
+    "danbooru_text": "An effect where part of the image appears blurry and out-of-focus. This could be the foreground , the background , or both. This mimics the photographic effect that's caused by a camera only being able to focus on one distance at a time, making objects at other distances appear blurry. This is often used artistically to draw attention to one part of the image. Examples Blurry foreground Blurry background Everything but the face is out-of-focus See also bokeh blurry background blurry foreground Tag group:Image composition The following tags are aliased to this tag: focus_blur ( learn more ). This tag implicates blurry ( learn more ). The following tags implicate this tag: bokeh and soft_focus ( learn more ).",
+    "danbooru_translation": "被写界深度, 피사계심도, 虚化背景, 虚化前景, 景深",
+    "definition_short": "An effect where part of the image appears blurry and out-of-focus. This could be the foreground , the background , or both. This mimics the photographic effect that's caused by a camera only being able to focus on one distance at a time, making objects at other distances appear blurry.",
+    "axes": [
+      "camera"
+    ],
+    "prompt_slot": "camera",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "depth of field: effect where part of the image appears blurry and out-of-focus.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review",
+      "camera_not_style"
+    ]
+  },
+  {
+    "id": "simple_background",
+    "tag": "simple_background",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/simple_background",
+    "danbooru_text": "An image with an empty or featureless background. As a rule of thumb, such pictures can be easily extracted from the background, and placed on other backgrounds. A fully transparent background also counts for simple. See also white background negative space Tag group:Backgrounds",
+    "danbooru_translation": "简单背景",
+    "definition_short": "An image with an empty or featureless background. As a rule of thumb, such pictures can be easily extracted from the background, and placed on other backgrounds. A fully transparent background also counts for simple.",
+    "axes": [
+      "background"
+    ],
+    "prompt_slot": "scene",
+    "related_ids": [
+      "negative_space",
+      "white_background",
+      "gradient_background"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "simple featureless or easily separable background",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "gradient_background",
+    "tag": "gradient_background",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/gradient_background",
+    "danbooru_text": "A background with gradient colors. Examples See also Tag group:Backgrounds Gradient Radial gradient background The following tags implicate this tag: radial_gradient_background ( learn more ).",
+    "danbooru_translation": "渐变色背景",
+    "definition_short": "A background with gradient colors.",
+    "axes": [
+      "background"
+    ],
+    "prompt_slot": "scene",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "gradient background: background with gradient colors.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "short_wiki",
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "cowboy_shot",
+    "tag": "cowboy_shot",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/cowboy_shot",
+    "danbooru_text": "An image framed to show a character from the thighs up, including their face. The character's legs should cut off at the bottom of the image; typically around thigh level, but can be as low as at/right above the knees. Named after Western movies, where actors were filmed from the thighs up to show the character's holstered gun along with their face. Examples Related Tags close-up portrait upper body feet out of frame full body See also cropped legs Tag group:Image composition External links Wikipedia: American shot Wikipedia: Shot (filmmaking)",
+    "danbooru_translation": "中景镜头",
+    "definition_short": "An image framed to show a character from the thighs up, including their face. The character's legs should cut off at the bottom of the image; typically around thigh level, but can be as low as at/right above the knees. Named after Western movies, where actors were filmed from the thighs up to show the character's holstered gun along with their face.",
+    "axes": [
+      "camera"
+    ],
+    "prompt_slot": "camera",
+    "related_ids": [
+      "upper_body",
+      "portrait",
+      "full_body"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "thighs-up framing including the face (cowboy shot)",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review",
+      "camera_not_style"
+    ]
+  },
+  {
+    "id": "upper_body",
+    "tag": "upper_body",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/upper_body",
+    "danbooru_text": "An image of the upper body of the character, approximately from the waist up. This may or may not include the head. Examples Related tags close-up cropped torso portrait cowboy shot lower body full body See also Tag group:image composition The following tags are aliased to this tag: bust ( learn more ).",
+    "danbooru_translation": "上半身, 中近景镜头",
+    "definition_short": "An image of the upper body of the character, approximately from the waist up. This may or may not include the head. Examples Related tags close-up cropped torso portrait cowboy shot lower body full body",
+    "axes": [
+      "camera"
+    ],
+    "prompt_slot": "camera",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "upper body: image of the upper body of the character, approximately from the waist up.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review",
+      "camera_not_style"
+    ]
+  },
+  {
+    "id": "from_below",
+    "tag": "from_below",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/from_below",
+    "danbooru_text": "Perspective that has the viewer looking up toward a character. Traditionally used to emphasize a character's importance, as a child looking up to an adult. Just as often used simply to look up a skirt. The horizon line will be very close to or below the bottom of the picture. Examples Related tags pantyshot upskirt mtu virus See also from above from behind from side looking down Tag Group:Image Composition The following tags are aliased to this tag: low_angle , view_from_below , and viewed_from_below ( learn more ).",
+    "danbooru_translation": "ローアングル, ぶちアングル, アオリ",
+    "definition_short": "Perspective that has the viewer looking up toward a character. Traditionally used to emphasize a character's importance, as a child looking up to an adult. Just as often used simply to look up a skirt. The horizon line will be very close to or below the bottom of the picture. Examples Related tags pantyshot upskirt mtu virus",
+    "axes": [
+      "camera"
+    ],
+    "prompt_slot": "camera",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "from below: perspective that has the viewer looking up toward a character.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review",
+      "camera_not_style"
+    ]
+  },
+  {
+    "id": "negative_space",
+    "tag": "negative_space",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/negative_space",
+    "danbooru_text": "Images that are not cropped to focus on their subject, but which include a noticeable amount of seemingly unnecessary empty space in the frame. This might be done to indicate movement, isolation, or simply to leave room for text to be added. Not to be confused with blending . Examples See also simple background wide shot Tag Group:Image Composition",
+    "danbooru_translation": "余白",
+    "definition_short": "Images that are not cropped to focus on their subject, but which include a noticeable amount of seemingly unnecessary empty space in the frame. This might be done to indicate movement, isolation, or simply to leave room for text to be added. Not to be confused with blending .",
+    "axes": [
+      "background"
+    ],
+    "prompt_slot": "camera",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "negative space: images that are not cropped to focus on their subject, but which include a noticeable amount of seemingly unnecessary empty space in the frame.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "must22_resolved",
+      "camera_not_style",
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "ligne_claire",
+    "tag": "ligne_claire",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/ligne_claire",
+    "danbooru_text": "Ligne claire (French for \"clear line\") is an art style characterized by strong black outlines , flat colors , and detailed backgrounds with little contrast between the subject and the background. The style was popularized by Hergé, the creator of Tintin . In anime related art, the style was popularized by Cogecha . Examples See also flat color Tag group:Image composition External links Comic Book Glossary: Ligne claire Wikipedia: Ligne claire",
+    "danbooru_translation": "リーニュクレール",
+    "definition_short": "Ligne claire (French for \"clear line\") is an art style characterized by strong black outlines , flat colors , and detailed backgrounds with little contrast between the subject and the background. The style was popularized by Hergé, the creator of Tintin . In anime related art, the style was popularized by Cogecha .",
+    "axes": [
+      "line",
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "ligne claire: ligne claire (French for \"clear line\") is an art style characterized by strong black outlines , flat colors , and detailed backgrounds with little contrast between the subject and the background.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "sumi-e",
+    "tag": "sumi-e",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/sumi-e",
+    "danbooru_text": "A type of Japanese-style wash painting using only black ink, few lines, and eschewing \"useless details\". The game Okami is done almost entirely in sumi-e style. See also nihonga ukiyo-e External links Wikipedia: Ink and wash painting",
+    "danbooru_translation": "墨絵",
+    "definition_short": "A type of Japanese-style wash painting using only black ink, few lines, and eschewing \"useless details\". The game Okami is done almost entirely in sumi-e style.",
+    "axes": [
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "sumi-e: type of Japanese-style wash painting using only black ink, few lines, and eschewing \"useless details\".",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "impressionism",
+    "tag": "impressionism",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/impressionism",
+    "danbooru_text": "Impressionist art shows life-like subjects painted in a broad quick style, with many short visible brushstrokes that are easily seen and colours that are often bright making up the artwork. The impressionist art movement was created by Claude Monet , around the year 1860. Examples See also Pointillism Claude Monet (style) Vincent van Gogh (style)",
+    "danbooru_translation": "印象派, 印象主義",
+    "definition_short": "Impressionist art shows life-like subjects painted in a broad quick style, with many short visible brushstrokes that are easily seen and colours that are often bright making up the artwork. The impressionist art movement was created by Claude Monet , around the year 1860.",
+    "axes": [
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "impressionism: impressionist art shows life-like subjects painted in a broad quick style, with many short visible brushstrokes that are easily seen and colours that are often bright making up the artwork.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "sketch",
+    "tag": "sketch",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/sketch",
+    "danbooru_text": "A hasty or undetailed drawing or painting often made as a preliminary study. Traits include rough lines, monochrome or basic coloring, and left over structural shapes. Not all pictures with these traits are considered sketches, such as post #2721361 and post #2722170 . Posts with proper use of the sketch tag are post #2720851 and post #2722791 . Abbreviated on Pixiv as \"rkgk\", which comes from the Japanese word for sketch (落書き, rakugaki ). Not all pictured tagged as \"sketch\" by the artist should be tagged as sketch on Danbooru. The picture must look like a sketch for it to apply. Translated tags have been removed from this wiki, because artists tend to use this tag in a very misleading way. Sketches are not sufficient reasons for flagging. See howto:flag . Not to be confused with sketching , which is used for when a character within the image is sketching an image themselves. See also doodle inset oekaki partially colored squiggle unfinished The following tags are aliased to this tag: rough and rough_sketch ( learn more ).",
+    "danbooru_translation": null,
+    "definition_short": "A hasty or undetailed drawing or painting often made as a preliminary study. Traits include rough lines, monochrome or basic coloring, and left over structural shapes. Not all pictures with these traits are considered sketches, such as post #2721361 and post #2722170 . Posts with proper use of the sketch tag are post #2720851 and post #2722791 .",
+    "axes": [
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "sketch: hasty or undetailed drawing or painting often made as a preliminary study.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "photorealistic",
+    "tag": "photorealistic",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/photorealistic",
+    "danbooru_text": "Artwork so realistic it could be mistaken for a photo except upon close inspection. Examples See also realistic Tag group:Visual aesthetic This tag implicates realistic ( learn more ).",
+    "danbooru_translation": "写真かと思った",
+    "definition_short": "Artwork so realistic it could be mistaken for a photo except upon close inspection.",
+    "axes": [
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [
+      "flat_color",
+      "anime_coloring",
+      "sketch"
+    ],
+    "krea2_nl": "photorealistic: artwork so realistic it could be mistaken for a photo except upon close inspection.",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0",
+    "quality_flags": [
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "ink_wash_painting",
+    "tag": "ink_wash_painting",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/ink_wash_painting",
+    "danbooru_text": "A type of Chinese painting that uses black ink in different concentrations. See also Calligraphy Faux traditional media Zhongguo hua External link Wikipedia article: Ink wash painting",
+    "danbooru_translation": "水墨畫, 墨絵, 水墨画, 수묵화, 幀水墨",
+    "definition_short": "A type of Chinese painting that uses black ink in different concentrations.",
+    "axes": [
+      "medium",
+      "aesthetic",
+      "shading"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [],
+    "opposes_ids": [],
+    "krea2_nl": "ink wash painting with black ink value concentrations, spare brush calligraphy feel, traditional wash look",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0+gap",
+    "quality_flags": [
+      "gap_fill_user_list",
+      "must_gap_policy",
+      "needs_nl_review"
+    ]
+  },
+  {
+    "id": "cel_rendering",
+    "tag": "cel_rendering",
+    "danbooru_url": "https://danbooru.donmai.us/wiki_pages/cel_rendering",
+    "danbooru_text": "A technique found in 3D media that mimics the appearance of 2D illustrations. A well-known example is The Legend of Zelda 's Breath of the Wild . In 3D media, cel rendering is typically employed by use of minimalist textures and shaders. This may include hard-edged shadows and highlights, sometimes to a degree that causes visual color banding , and other times, there may be an intentional omission of shadows altogether  (e.g. Untitled Goose Game ). There may also be use of a prominent outline ( Okami ), and on the flipside, there may be an omission of an outline altogether. For the 2D cel shading technique, see anime coloring instead. Media examples Anime Ajin BanG Dream! Trigun Stampede Videogames Jet Set Radio NEO: The World Ends With You Ni no Kuni The Legend of Zelda: The Wind Waker See also Low poly",
+    "danbooru_translation": "トゥーンシェーディング, 三渲二",
+    "definition_short": "A technique found in 3D media that mimics the appearance of 2D illustrations. A well-known example is The Legend of Zelda 's Breath of the Wild . In 3D media, cel rendering is typically employed by use of minimalist textures and shaders.",
+    "axes": [
+      "shading",
+      "aesthetic"
+    ],
+    "prompt_slot": "style",
+    "related_ids": [
+      "anime_coloring"
+    ],
+    "opposes_ids": [],
+    "krea2_nl": "3D cel-shaded rendering with hard shade bands and animated-film plastic lighting",
+    "krea2_emit": true,
+    "nl_status": "draft_auto",
+    "source_dataset": "CheNing233/datasets_danbooru_tag_wiki",
+    "ingest_version": "0.1.0+gap",
+    "quality_flags": [
+      "gap_fill_user_list",
+      "must_gap_policy",
+      "needs_nl_review"
+    ]
+  }
+]
