@@ -1,5 +1,7 @@
 # danbooru-style-lexicon
 
+[繁體中文（台灣）](README.zh-TW.md)
+
 A Danbooru-derived visual-style lexicon and Hermes plugin for expanding simple
 style requests into English prompt segments suitable for a Krea2 Turbo
 workflow.
