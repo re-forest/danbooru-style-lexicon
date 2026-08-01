@@ -1,75 +1,69 @@
 # danbooru-style-lexicon
 
-[繁體中文（台灣）](README.zh-TW.md)
+[English](README.en.md) | [繁體中文（台灣）](README.zh-TW.md)
 
-A Danbooru-derived visual-style lexicon and Hermes plugin for expanding simple
-style requests into English prompt segments suitable for a Krea2 Turbo
-workflow.
+這是一套衍生自 Danbooru 的視覺風格詞彙庫與 Hermes 外掛，可將簡單的
+風格需求擴寫成適合 Krea2 Turbo 工作流程使用的英文提示詞片段。
 
-## What it provides
+## 提供的功能
 
-- A fixed lexicon snapshot with 568 records: 250 emittable, 318 blocked, and
-  44 core entries.
-- `style_lexicon_search` for retrieving relevant style candidates.
-- `style_lexicon_get` for reading selected records by stable ID.
-- The `expand-krea2-style` skill, which guides Hermes in using the lexicon as
-  supplemental knowledge rather than as a complete prompt generator.
+- 固定版本的詞彙庫快照，共有 568 筆紀錄：250 筆可輸出、318 筆封鎖，
+  以及 44 筆核心項目。
+- `style_lexicon_search`：搜尋相關的風格候選項目。
+- `style_lexicon_get`：依穩定 ID 讀取指定紀錄。
+- `expand-krea2-style` skill：引導 Hermes 將詞彙庫當作補充知識使用，
+  而不是把它當成完整的提示詞產生器。
 
-The intended flow is:
+預期流程如下：
 
-1. The user gives Hermes a simple style description in natural language.
-2. Hermes translates or interprets it as English retrieval concepts.
-3. The plugin returns relevant lexicon fragments.
-4. Hermes selects useful fragments and may supplement them with ordinary
-   English when the lexicon does not cover the request.
-5. Hermes produces an English prompt or style segment for the next ComfyUI
-   Krea2 Turbo workflow stage.
+1. 使用者以自然語言向 Hermes 提供簡單的風格描述。
+2. Hermes 將描述翻譯或解讀成英文搜尋概念。
+3. 外掛回傳相關的詞彙庫片段。
+4. Hermes 挑選有用的片段；若詞彙庫未涵蓋需求，也可以補充一般英文。
+5. Hermes 產生英文提示詞或風格片段，交給下一階段的 ComfyUI Krea2
+   Turbo 工作流程使用。
 
-## Scope and limitations
+## 適用範圍與限制
 
-- This is not a complete Danbooru tag database.
-- Only records with `krea2_emit: true` may be emitted as lexicon-derived prompt
-  fragments.
-- Blocked records are non-emittable lexicon records; their concepts are not
-  forbidden from ordinary natural-language expression by Hermes.
-- The lexicon content is an LLM-assisted draft and has not been manually
-  polished entry by entry.
-- The plugin is designed for Hermes and Krea2 Turbo-oriented workflows. It does
-  not claim identical behavior across every LLM or image model.
-- This project is independent and is not affiliated with Danbooru.
+- 這不是完整的 Danbooru 標籤資料庫。
+- 只有 `krea2_emit: true` 的紀錄可作為源自詞彙庫的提示詞片段輸出。
+- 被封鎖的紀錄不可直接從詞彙庫輸出，但不代表 Hermes 不能以一般自然
+  語言表達相同概念。
+- 詞彙庫內容是由大型語言模型協助產生的草稿，尚未逐筆人工潤飾。
+- 這個外掛是針對 Hermes 與 Krea2 Turbo 工作流程設計，不保證在所有
+  大型語言模型或影像模型上都有相同行為。
+- 本專案為獨立專案，與 Danbooru 無關。
 
-## Installation
+## 安裝
 
-See [INSTALL.md](INSTALL.md) for the Hermes plugin and skill installation
-instructions.
+Hermes 外掛與 skill 的安裝方式請參閱 [INSTALL.md](INSTALL.md)。
 
-## Development
+## 開發與驗證
 
-Run the deterministic test suite:
+執行可重現的測試套件：
 
 ```powershell
 python -m unittest discover -s tests -v
 ```
 
-Validate the lexicon and inspect retrieval behavior:
+驗證詞彙庫並檢查搜尋行為：
 
 ```powershell
 python scripts/validate_lexicon.py
 python scripts/probe_retrieval.py
 ```
 
-Build the distributable plugin archive:
+建立可發布的外掛壓縮檔：
 
 ```powershell
 python scripts/build_release.py
 ```
 
-## Data provenance and licensing
+## 資料來源與授權
 
-The lexicon was derived from the public
+本詞彙庫衍生自公開的
 [`CheNing233/datasets_danbooru_tag_wiki`](https://huggingface.co/datasets/CheNing233/datasets_danbooru_tag_wiki)
-dataset and transformed for this retrieval and prompt-expansion use case.
+資料集，並針對本專案的搜尋與提示詞擴寫用途進行轉換。
 
-Project code and original documentation are released under the MIT License.
-Source-derived wiki text remains subject to the terms and attribution
-requirements of its original contributors and source.
+本專案的程式碼與原創文件以 MIT License 釋出。衍生自來源的 wiki 文字，
+仍受原始貢獻者與來源所適用的條款及姓名標示要求約束。

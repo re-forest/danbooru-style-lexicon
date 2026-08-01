@@ -1,6 +1,6 @@
 # danbooru-style-lexicon
 
-[English](README.md) | 繁體中文（台灣）
+[English](README.en.md) | [繁體中文（台灣）](README.md)
 
 這是一套衍生自 Danbooru 的視覺風格詞彙庫與 Hermes 外掛，可將簡單的
 風格需求擴寫成適合 Krea2 Turbo 工作流程使用的英文提示詞片段。
